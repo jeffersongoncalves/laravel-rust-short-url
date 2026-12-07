@@ -2,6 +2,10 @@
 
 # Laravel Rust Short URL
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-short-url?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-short-url/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-short-url/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-short-url/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-short-url?style=flat-square)](LICENSE.md)
+
 Short URLs for [Laravel for Rust](https://laravel.com/rust):
 
 - **Links:** random (7 chars, reserved words skipped) or custom keys, title/notes, owner id, enable/disable.
