@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-short-url"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Short URLs for Laravel for Rust: random or custom keys, expiry, visit limits, single-use links, query forwarding and UTM tagging, privacy-friendly visit tracking (hashed IPs, bots, devices, referers, geo from CDN headers)"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-short-url"
+keywords = ["laravel", "short-url", "url-shortener", "redirect", "analytics"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-visitor-fingerprint = { git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+serde = { version = "1", features = ["derive"] }
+url = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
