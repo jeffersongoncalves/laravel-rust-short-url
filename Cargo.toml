@@ -10,7 +10,7 @@ keywords = ["laravel", "short-url", "url-shortener", "redirect", "analytics"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-visitor-fingerprint = { git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+laravel-rust-visitor-fingerprint = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
 serde = { version = "1", features = ["derive"] }
 url = "2"
 
