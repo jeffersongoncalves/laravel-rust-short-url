@@ -22,8 +22,8 @@ Rust port of [jeffersongoncalves/laravel-short-url](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-short-url = "0.1"
-laravel-rust-visitor-fingerprint = "0.2"
+jeffersongoncalves-laravel-rust-short-url = "0.1"
+jeffersongoncalves-laravel-rust-visitor-fingerprint = "0.2"
 ```
 
 ```rust
